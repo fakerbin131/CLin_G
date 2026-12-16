@@ -1,0 +1,31 @@
+name: Bug report
+description: Something is not working as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: mc
+    attributes:
+      label: Minecraft & NeoForge version
+      placeholder: "26.1.2 / 26.1.2.94"
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Attribute Diff version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste `latest.log` or screenshots if available.
+      render: text
