@@ -12,6 +12,7 @@ issueTrackerURL="${mod_issue_url}"
 description='''
 Floating, rolling-number pop-ups whenever your attributes change — green for gain, red for loss. Client-side only, works on any server. Fully configurable in-game.
 每当玩家身上的属性数值变化，就在屏幕指定位置飘出一条：数字从旧值滚到新值，涨绿跌红。纯客户端，装到服务器上也能用。
+Made with AI assistance (DeepSeek model). 使用 AI 辅助制作（DeepSeek 模型）。
 '''
 
 [[dependencies.${mod_id}]]

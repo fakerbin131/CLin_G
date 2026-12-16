@@ -6,6 +6,8 @@
 
 <p align="center">Floating, rolling-number pop-ups whenever your attributes change.</p>
 
+> **AI notice / AI 声明：** This mod was made with AI assistance, using the **DeepSeek** model as a helper. 本模组使用 AI 辅助制作，并使用了 **DeepSeek** 模型辅助。
+
 ---
 
 ## English

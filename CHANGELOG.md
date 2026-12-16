@@ -13,3 +13,4 @@ First public release.
   - hidden attribute list, gain / loss colors, rolling number animation toggle
   - icon on/off, icon colors, icon size and X/Y offset per icon
 - English and Simplified Chinese translations.
+- Developed with AI assistance (DeepSeek model). 使用 DeepSeek 模型辅助制作。
