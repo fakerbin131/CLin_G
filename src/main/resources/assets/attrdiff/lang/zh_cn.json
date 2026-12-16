@@ -1,0 +1,157 @@
+{
+  "attrdiff.configuration.title": "属性变化提示 设置",
+  "attrdiff.configuration.section.display": "显示",
+  "attrdiff.configuration.section.display.tooltip": "属性变化飘字的位置、排列与颜色",
+
+  "attrdiff.configuration.position": "位置",
+  "attrdiff.configuration.position.tooltip": "整块飘字贴在屏幕的哪个位置",
+  "attrdiff.configuration.position.top_left": "左上",
+  "attrdiff.configuration.position.top_center": "顶部居中",
+  "attrdiff.configuration.position.top_right": "右上",
+  "attrdiff.configuration.position.center": "屏幕正中",
+  "attrdiff.configuration.position.bottom_left": "左下",
+  "attrdiff.configuration.position.bottom_center": "底部居中",
+  "attrdiff.configuration.position.bottom_right": "右下",
+
+  "attrdiff.configuration.offsetX": "水平偏移",
+  "attrdiff.configuration.offsetX.tooltip": "在所选位置的基础上左右微调（像素）",
+  "attrdiff.configuration.offsetY": "垂直偏移",
+  "attrdiff.configuration.offsetY.tooltip": "在所选位置的基础上上下微调（像素）",
+
+  "attrdiff.configuration.maxLines": "显示行数",
+  "attrdiff.configuration.maxLines.tooltip": "同时显示几条；拉到 11 表示无上限",
+
+  "attrdiff.configuration.layout": "显示方向",
+  "attrdiff.configuration.layout.tooltip": "竖直：一条一行；横向：一条挨一条排成一行",
+  "attrdiff.configuration.layout.vertical": "竖直",
+  "attrdiff.configuration.layout.horizontal": "横向",
+
+  "attrdiff.configuration.opacity": "透明度",
+  "attrdiff.configuration.opacity.tooltip": "0 = 完全透明，100 = 完全不透明",
+
+  "attrdiff.configuration.showComparison": "显示前后对比",
+  "attrdiff.configuration.showComparison.tooltip": "开启后在数值后面写 (旧值⇨新值)，例如 攻击伤害 10 (10⇨12)",
+
+  "attrdiff.configuration.fadeTicks": "淡化时间（Tick）",
+  "attrdiff.configuration.fadeTicks.tooltip": "一条飘字从出现到彻底消失的总时长，20 Tick = 1 秒",
+
+  "attrdiff.configuration.queueMode": "排队制",
+  "attrdiff.configuration.queueMode.tooltip": "一次只显示一条，上一条彻底消失后再显示下一条；最多排队 32 条，超过会顶掉正在显示的那条",
+
+  "attrdiff.configuration.hiddenAttributes": "不显示的属性",
+  "attrdiff.configuration.hiddenAttributes.tooltip": "填属性 id（如 minecraft:movement_speed），列出的属性变化不显示",
+
+  "attrdiff.configuration.gainColor": "增加时颜色",
+  "attrdiff.configuration.gainColor.tooltip": "属性变大时数字的颜色，十六进制 #RRGGBB",
+
+  "attrdiff.configuration.lossColor": "减少时颜色",
+  "attrdiff.configuration.lossColor.tooltip": "属性变小时数字的颜色，十六进制 #RRGGBB",
+
+  "attrdiff.configuration.animateChange": "显示数值滚动动画",
+  "attrdiff.configuration.animateChange.tooltip": "关闭后直接显示改变后的数值，数字不做滚动",
+
+  "attrdiff.configuration.showIcon": "显示属性标志",
+  "attrdiff.configuration.showIcon.tooltip": "在属性名字前面画箭头：增加 ↑ / 减少 ↓",
+
+  "attrdiff.configuration.iconGainColor": "增加时标志颜色",
+  "attrdiff.configuration.iconGainColor.tooltip": "增加箭头（↑）的颜色，十六进制 #RRGGBB；留空 = 跟随增加时颜色",
+
+  "attrdiff.configuration.iconLossColor": "减少时标志颜色",
+  "attrdiff.configuration.iconLossColor.tooltip": "减少箭头（↓）的颜色，十六进制 #RRGGBB；留空 = 跟随减少时颜色",
+
+  "attrdiff.configuration.iconGainSize": "增加标志大小（↑，等比）",
+  "attrdiff.configuration.iconGainSize.tooltip": "增加箭头（↑）的像素大小，正方形等比缩放（源图 16×16）",
+
+  "attrdiff.configuration.iconLossSize": "减少标志大小（↓，等比）",
+  "attrdiff.configuration.iconLossSize.tooltip": "减少箭头（↓）的像素大小，正方形等比缩放（源图 16×16）",
+
+  "attrdiff.configuration.iconGainX": "增加标志 X 偏移（↑）",
+  "attrdiff.configuration.iconGainX.tooltip": "增加箭头的水平偏移（像素），正数往右，相对名字左侧的默认位置",
+
+  "attrdiff.configuration.iconGainY": "增加标志 Y 偏移（↑）",
+  "attrdiff.configuration.iconGainY.tooltip": "增加箭头的垂直偏移（像素），正数往下",
+
+  "attrdiff.configuration.iconLossX": "减少标志 X 偏移（↓）",
+  "attrdiff.configuration.iconLossX.tooltip": "减少箭头的水平偏移（像素），正数往右，相对名字左侧的默认位置",
+
+  "attrdiff.configuration.iconLossY": "减少标志 Y 偏移（↓）",
+  "attrdiff.configuration.iconLossY.tooltip": "减少箭头的垂直偏移（像素），正数往下",
+
+  "attrdiff.configuration.attrdiff.client.toml.display": "显示",
+  "attrdiff.configuration.section.attrdiff.client.toml.display": "显示",
+  "attrdiff.configuration.section.attrdiff.client.toml.display.tooltip": "属性变化飘字的位置、排列与颜色",
+
+  "attrdiff.configuration.attrdiff.client.toml.position": "位置",
+  "attrdiff.configuration.attrdiff.client.toml.position.tooltip": "整块飘字贴在屏幕的哪个位置",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_left": "左上",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_center": "顶部居中",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_right": "右上",
+  "attrdiff.configuration.attrdiff.client.toml.position.center": "屏幕正中",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_left": "左下",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_center": "底部居中",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_right": "右下",
+
+  "attrdiff.configuration.attrdiff.client.toml.offsetX": "水平偏移",
+  "attrdiff.configuration.attrdiff.client.toml.offsetX.tooltip": "在所选位置的基础上左右微调（像素）",
+  "attrdiff.configuration.attrdiff.client.toml.offsetY": "垂直偏移",
+  "attrdiff.configuration.attrdiff.client.toml.offsetY.tooltip": "在所选位置的基础上上下微调（像素）",
+
+  "attrdiff.configuration.attrdiff.client.toml.maxLines": "显示行数",
+  "attrdiff.configuration.attrdiff.client.toml.maxLines.tooltip": "同时显示几条；拉到 11 表示无上限",
+
+  "attrdiff.configuration.attrdiff.client.toml.layout": "显示方向",
+  "attrdiff.configuration.attrdiff.client.toml.layout.tooltip": "竖直：一条一行；横向：一条挨一条排成一行",
+  "attrdiff.configuration.attrdiff.client.toml.layout.vertical": "竖直",
+  "attrdiff.configuration.attrdiff.client.toml.layout.horizontal": "横向",
+
+  "attrdiff.configuration.attrdiff.client.toml.opacity": "透明度",
+  "attrdiff.configuration.attrdiff.client.toml.opacity.tooltip": "0 = 完全透明，100 = 完全不透明",
+
+  "attrdiff.configuration.attrdiff.client.toml.showComparison": "显示前后对比",
+  "attrdiff.configuration.attrdiff.client.toml.showComparison.tooltip": "开启后在数值后面写 (旧值⇨新值)，例如 攻击伤害 10 (10⇨12)",
+
+  "attrdiff.configuration.attrdiff.client.toml.fadeTicks": "淡化时间（Tick）",
+  "attrdiff.configuration.attrdiff.client.toml.fadeTicks.tooltip": "一条飘字从出现到彻底消失的总时长，20 Tick = 1 秒",
+
+  "attrdiff.configuration.attrdiff.client.toml.queueMode": "排队制",
+  "attrdiff.configuration.attrdiff.client.toml.queueMode.tooltip": "一次只显示一条，上一条彻底消失后再显示下一条；最多排队 32 条，超过会顶掉正在显示的那条",
+
+  "attrdiff.configuration.attrdiff.client.toml.hiddenAttributes": "不显示的属性",
+  "attrdiff.configuration.attrdiff.client.toml.hiddenAttributes.tooltip": "填属性 id（如 minecraft:movement_speed），列出的属性变化不显示",
+
+  "attrdiff.configuration.attrdiff.client.toml.gainColor": "增加时颜色",
+  "attrdiff.configuration.attrdiff.client.toml.gainColor.tooltip": "属性变大时数字的颜色，十六进制 #RRGGBB",
+
+  "attrdiff.configuration.attrdiff.client.toml.lossColor": "减少时颜色",
+  "attrdiff.configuration.attrdiff.client.toml.lossColor.tooltip": "属性变小时数字的颜色，十六进制 #RRGGBB",
+
+  "attrdiff.configuration.attrdiff.client.toml.animateChange": "显示数值滚动动画",
+  "attrdiff.configuration.attrdiff.client.toml.animateChange.tooltip": "关闭后直接显示改变后的数值，数字不做滚动",
+
+  "attrdiff.configuration.attrdiff.client.toml.showIcon": "显示属性标志",
+  "attrdiff.configuration.attrdiff.client.toml.showIcon.tooltip": "在属性名字前面画箭头：增加 ↑ / 减少 ↓",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainColor": "增加时标志颜色",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainColor.tooltip": "增加箭头（↑）的颜色，十六进制 #RRGGBB；留空 = 跟随增加时颜色",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossColor": "减少时标志颜色",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossColor.tooltip": "减少箭头（↓）的颜色，十六进制 #RRGGBB；留空 = 跟随减少时颜色",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainSize": "增加标志大小（↑，等比）",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainSize.tooltip": "增加箭头（↑）的像素大小，正方形等比缩放（源图 16×16）",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossSize": "减少标志大小（↓，等比）",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossSize.tooltip": "减少箭头（↓）的像素大小，正方形等比缩放（源图 16×16）",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainX": "增加标志 X 偏移（↑）",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainX.tooltip": "增加箭头的水平偏移（像素），正数往右，相对名字左侧的默认位置",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainY": "增加标志 Y 偏移（↑）",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainY.tooltip": "增加箭头的垂直偏移（像素），正数往下",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossX": "减少标志 X 偏移（↓）",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossX.tooltip": "减少箭头的水平偏移（像素），正数往右，相对名字左侧的默认位置",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossY": "减少标志 Y 偏移（↓）",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossY.tooltip": "减少箭头的垂直偏移（像素），正数往下"
+}

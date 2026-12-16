@@ -1,0 +1,157 @@
+{
+  "attrdiff.configuration.title": "Attribute Diff Settings",
+  "attrdiff.configuration.section.display": "Display",
+  "attrdiff.configuration.section.display.tooltip": "Position, layout and colors of attribute change pop-ups",
+
+  "attrdiff.configuration.position": "Position",
+  "attrdiff.configuration.position.tooltip": "Where the pop-up block is anchored on screen",
+  "attrdiff.configuration.position.top_left": "Top Left",
+  "attrdiff.configuration.position.top_center": "Top Center",
+  "attrdiff.configuration.position.top_right": "Top Right",
+  "attrdiff.configuration.position.center": "Center",
+  "attrdiff.configuration.position.bottom_left": "Bottom Left",
+  "attrdiff.configuration.position.bottom_center": "Bottom Center",
+  "attrdiff.configuration.position.bottom_right": "Bottom Right",
+
+  "attrdiff.configuration.offsetX": "Horizontal Offset",
+  "attrdiff.configuration.offsetX.tooltip": "Fine tune left/right from the chosen position (pixels)",
+  "attrdiff.configuration.offsetY": "Vertical Offset",
+  "attrdiff.configuration.offsetY.tooltip": "Fine tune up/down from the chosen position (pixels)",
+
+  "attrdiff.configuration.maxLines": "Max Lines",
+  "attrdiff.configuration.maxLines.tooltip": "How many to show at once; 11 means unlimited",
+
+  "attrdiff.configuration.layout": "Layout",
+  "attrdiff.configuration.layout.tooltip": "Vertical: one per line; Horizontal: side by side, wraps when full",
+  "attrdiff.configuration.layout.vertical": "Vertical",
+  "attrdiff.configuration.layout.horizontal": "Horizontal",
+
+  "attrdiff.configuration.opacity": "Opacity",
+  "attrdiff.configuration.opacity.tooltip": "0 = fully transparent, 100 = fully opaque",
+
+  "attrdiff.configuration.showComparison": "Show Before/After",
+  "attrdiff.configuration.showComparison.tooltip": "Append (old⇨new) after the value, e.g. Attack Damage 10 (10⇨12)",
+
+  "attrdiff.configuration.fadeTicks": "Fade Time (Ticks)",
+  "attrdiff.configuration.fadeTicks.tooltip": "Total lifetime of one pop-up; 20 ticks = 1 second",
+
+  "attrdiff.configuration.queueMode": "Queue Mode",
+  "attrdiff.configuration.queueMode.tooltip": "Show one at a time, next appears after the previous fully fades; up to 32 queued, overflow replaces the current one",
+
+  "attrdiff.configuration.hiddenAttributes": "Hidden Attributes",
+  "attrdiff.configuration.hiddenAttributes.tooltip": "Attribute ids to hide (e.g. minecraft:movement_speed)",
+
+  "attrdiff.configuration.gainColor": "Gain Color",
+  "attrdiff.configuration.gainColor.tooltip": "Value color when the attribute increases, hex #RRGGBB",
+
+  "attrdiff.configuration.lossColor": "Loss Color",
+  "attrdiff.configuration.lossColor.tooltip": "Value color when the attribute decreases, hex #RRGGBB",
+
+  "attrdiff.configuration.animateChange": "Animate Value Roll",
+  "attrdiff.configuration.animateChange.tooltip": "When off, shows the final value directly without rolling numbers",
+
+  "attrdiff.configuration.showIcon": "Show Attribute Icon",
+  "attrdiff.configuration.showIcon.tooltip": "Draw an arrow before the attribute name: ↑ for gain / ↓ for loss",
+
+  "attrdiff.configuration.iconGainColor": "Gain Icon Color",
+  "attrdiff.configuration.iconGainColor.tooltip": "Color of the ↑ icon, hex #RRGGBB; blank = follow Gain Color",
+
+  "attrdiff.configuration.iconLossColor": "Loss Icon Color",
+  "attrdiff.configuration.iconLossColor.tooltip": "Color of the ↓ icon, hex #RRGGBB; blank = follow Loss Color",
+
+  "attrdiff.configuration.iconGainSize": "Gain Icon Size (↑, proportional)",
+  "attrdiff.configuration.iconGainSize.tooltip": "Pixel size of the ↑ icon, scaled proportionally from the 16×16 source",
+
+  "attrdiff.configuration.iconLossSize": "Loss Icon Size (↓, proportional)",
+  "attrdiff.configuration.iconLossSize.tooltip": "Pixel size of the ↓ icon, scaled proportionally from the 16×16 source",
+
+  "attrdiff.configuration.iconGainX": "Gain Icon X Offset (↑)",
+  "attrdiff.configuration.iconGainX.tooltip": "Horizontal offset of the ↑ icon in pixels, positive moves right",
+
+  "attrdiff.configuration.iconGainY": "Gain Icon Y Offset (↑)",
+  "attrdiff.configuration.iconGainY.tooltip": "Vertical offset of the ↑ icon in pixels, positive moves down",
+
+  "attrdiff.configuration.iconLossX": "Loss Icon X Offset (↓)",
+  "attrdiff.configuration.iconLossX.tooltip": "Horizontal offset of the ↓ icon in pixels, positive moves right",
+
+  "attrdiff.configuration.iconLossY": "Loss Icon Y Offset (↓)",
+  "attrdiff.configuration.iconLossY.tooltip": "Vertical offset of the ↓ icon in pixels, positive moves down",
+
+  "attrdiff.configuration.attrdiff.client.toml.display": "Display",
+  "attrdiff.configuration.section.attrdiff.client.toml.display": "Display",
+  "attrdiff.configuration.section.attrdiff.client.toml.display.tooltip": "Position, layout and colors of attribute change pop-ups",
+
+  "attrdiff.configuration.attrdiff.client.toml.position": "Position",
+  "attrdiff.configuration.attrdiff.client.toml.position.tooltip": "Where the pop-up block is anchored on screen",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_left": "Top Left",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_center": "Top Center",
+  "attrdiff.configuration.attrdiff.client.toml.position.top_right": "Top Right",
+  "attrdiff.configuration.attrdiff.client.toml.position.center": "Center",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_left": "Bottom Left",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_center": "Bottom Center",
+  "attrdiff.configuration.attrdiff.client.toml.position.bottom_right": "Bottom Right",
+
+  "attrdiff.configuration.attrdiff.client.toml.offsetX": "Horizontal Offset",
+  "attrdiff.configuration.attrdiff.client.toml.offsetX.tooltip": "Fine tune left/right from the chosen position (pixels)",
+  "attrdiff.configuration.attrdiff.client.toml.offsetY": "Vertical Offset",
+  "attrdiff.configuration.attrdiff.client.toml.offsetY.tooltip": "Fine tune up/down from the chosen position (pixels)",
+
+  "attrdiff.configuration.attrdiff.client.toml.maxLines": "Max Lines",
+  "attrdiff.configuration.attrdiff.client.toml.maxLines.tooltip": "How many to show at once; 11 means unlimited",
+
+  "attrdiff.configuration.attrdiff.client.toml.layout": "Layout",
+  "attrdiff.configuration.attrdiff.client.toml.layout.tooltip": "Vertical: one per line; Horizontal: side by side, wraps when full",
+  "attrdiff.configuration.attrdiff.client.toml.layout.vertical": "Vertical",
+  "attrdiff.configuration.attrdiff.client.toml.layout.horizontal": "Horizontal",
+
+  "attrdiff.configuration.attrdiff.client.toml.opacity": "Opacity",
+  "attrdiff.configuration.attrdiff.client.toml.opacity.tooltip": "0 = fully transparent, 100 = fully opaque",
+
+  "attrdiff.configuration.attrdiff.client.toml.showComparison": "Show Before/After",
+  "attrdiff.configuration.attrdiff.client.toml.showComparison.tooltip": "Append (old⇨new) after the value, e.g. Attack Damage 10 (10⇨12)",
+
+  "attrdiff.configuration.attrdiff.client.toml.fadeTicks": "Fade Time (Ticks)",
+  "attrdiff.configuration.attrdiff.client.toml.fadeTicks.tooltip": "Total lifetime of one pop-up; 20 ticks = 1 second",
+
+  "attrdiff.configuration.attrdiff.client.toml.queueMode": "Queue Mode",
+  "attrdiff.configuration.attrdiff.client.toml.queueMode.tooltip": "Show one at a time, next appears after the previous fully fades; up to 32 queued, overflow replaces the current one",
+
+  "attrdiff.configuration.attrdiff.client.toml.hiddenAttributes": "Hidden Attributes",
+  "attrdiff.configuration.attrdiff.client.toml.hiddenAttributes.tooltip": "Attribute ids to hide (e.g. minecraft:movement_speed)",
+
+  "attrdiff.configuration.attrdiff.client.toml.gainColor": "Gain Color",
+  "attrdiff.configuration.attrdiff.client.toml.gainColor.tooltip": "Value color when the attribute increases, hex #RRGGBB",
+
+  "attrdiff.configuration.attrdiff.client.toml.lossColor": "Loss Color",
+  "attrdiff.configuration.attrdiff.client.toml.lossColor.tooltip": "Value color when the attribute decreases, hex #RRGGBB",
+
+  "attrdiff.configuration.attrdiff.client.toml.animateChange": "Animate Value Roll",
+  "attrdiff.configuration.attrdiff.client.toml.animateChange.tooltip": "When off, shows the final value directly without rolling numbers",
+
+  "attrdiff.configuration.attrdiff.client.toml.showIcon": "Show Attribute Icon",
+  "attrdiff.configuration.attrdiff.client.toml.showIcon.tooltip": "Draw an arrow before the attribute name: ↑ for gain / ↓ for loss",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainColor": "Gain Icon Color",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainColor.tooltip": "Color of the ↑ icon, hex #RRGGBB; blank = follow Gain Color",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossColor": "Loss Icon Color",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossColor.tooltip": "Color of the ↓ icon, hex #RRGGBB; blank = follow Loss Color",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainSize": "Gain Icon Size (↑, proportional)",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainSize.tooltip": "Pixel size of the ↑ icon, scaled proportionally from the 16×16 source",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossSize": "Loss Icon Size (↓, proportional)",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossSize.tooltip": "Pixel size of the ↓ icon, scaled proportionally from the 16×16 source",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainX": "Gain Icon X Offset (↑)",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainX.tooltip": "Horizontal offset of the ↑ icon in pixels, positive moves right",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconGainY": "Gain Icon Y Offset (↑)",
+  "attrdiff.configuration.attrdiff.client.toml.iconGainY.tooltip": "Vertical offset of the ↑ icon in pixels, positive moves down",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossX": "Loss Icon X Offset (↓)",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossX.tooltip": "Horizontal offset of the ↓ icon in pixels, positive moves right",
+
+  "attrdiff.configuration.attrdiff.client.toml.iconLossY": "Loss Icon Y Offset (↓)",
+  "attrdiff.configuration.attrdiff.client.toml.iconLossY.tooltip": "Vertical offset of the ↓ icon in pixels, positive moves down"
+}
